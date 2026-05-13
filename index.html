@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Pribadi Saya</title>
+
+    <!-- Hubungkan ke CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="headerUtama" class="judul" title="Halaman Profil">
+        <h1>Profil Pribadi Saya</h1>
+    </header>
+
+    <div class="container">
+
+        <!-- BAGIAN KIRI -->
+        <div class="left" id="profil" title="Data Profil">
+
+            <img src="profil.jpg" alt="Foto Profil Saya" width="200" height="200">
+
+            <div class="data">
+                <span class="label">Nama</span>
+                <span class="titik">:</span>
+                <span>Haerinnisa</span>
+            </div>
+
+            <div class="data">
+                <span class="label">NIM</span>
+                <span class="titik">:</span>
+                <span>246250011</span>
+            </div>
+
+            <div class="data">
+                <span class="label">Hobi</span>
+                <span class="titik">:</span>
+                <span>Tidur, Healing, Nonton</span>
+            </div>
+
+            <h3>Biodata</h3>
+            <table>
+                <tr>
+                    <th>Nama</th>
+                    <td>Haerinnisa</td>
+                </tr>
+                <tr>
+                    <th>Tanggal Lahir</th>
+                    <td>07 Juni 2006</td>
+                </tr>
+                <tr>
+                    <th>Alamat</th>
+                    <td>Jl. Kelapa II Lrg. 1</td>
+                </tr>
+                <tr>
+                    <th>Email</th>
+                    <td>nisa@email.com</td>
+                </tr>
+            </table>
+
+        </div>
+
+        <!-- BAGIAN KANAN -->
+        <div class="right" id="aktivitas" title="Hobi & Form">
+
+            <h3>Hobi (Unordered List)</h3>
+            <ul>
+                <li>Membaca</li>
+                <li>Menonton</li>
+                <li>Bermain Game</li>
+            </ul>
+
+            <h3>Aktivitas Favorit (Ordered List)</h3>
+            <ol>
+                <li>Belajar Coding</li>
+                <li>Olahraga</li>
+                <li>Jalan-jalan</li>
+            </ol>
+
+            <h3>Form Kontak</h3>
+            <form>
+
+                <label>Nama:</label><br>
+                <input type="text" name="nama"><br><br>
+
+                <label>Email:</label><br>
+                <input type="text" name="email"><br><br>
+
+                <label>Jenis Kelamin:</label><br>
+                <input type="radio" name="jk" value="L"> Laki-laki
+                <input type="radio" name="jk" value="P"> Perempuan<br><br>
+
+                <label>Hobi:</label><br>
+                <input type="checkbox" name="hobi" value="Membaca"> Membaca<br>
+                <input type="checkbox" name="hobi" value="Gaming"> Gaming<br>
+                <input type="checkbox" name="hobi" value="Olahraga"> Olahraga<br><br>
+
+                <button type="submit">Submit</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
